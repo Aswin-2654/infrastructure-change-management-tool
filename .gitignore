@@ -1,0 +1,5 @@
+.myvenv
+*__pycache__
+.env
+.env.example
+.env.test

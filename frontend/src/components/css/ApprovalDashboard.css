@@ -1,0 +1,222 @@
+.approval-dashboard {
+  width: 100%;
+}
+
+.approval-dashboard h2 {
+  color: #2c3e50;
+  margin-bottom: 24px;
+  border-bottom: 2px solid #e74c3c;
+  padding-bottom: 12px;
+}
+
+.dashboard-controls {
+  margin-bottom: 24px;
+  padding: 16px;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+}
+
+.filter-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.filter-group label {
+  font-weight: 600;
+  color: #2c3e50;
+  min-width: fit-content;
+}
+
+.filter-group select {
+  padding: 8px 12px;
+  border: 1px solid #bdc3c7;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  min-width: 150px;
+}
+
+.filter-group select:focus {
+  outline: none;
+  border-color: #e74c3c;
+  box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.1);
+}
+
+.loading,
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: #7f8c8d;
+  font-size: 16px;
+}
+
+.table-container {
+  overflow-x: auto;
+  border-radius: 4px;
+  border: 1px solid #ecf0f1;
+}
+
+.changes-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+.changes-table thead {
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #ecf0f1;
+}
+
+.changes-table th {
+  padding: 16px;
+  text-align: left;
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 14px;
+}
+
+.changes-table tbody tr {
+  border-bottom: 1px solid #ecf0f1;
+  transition: background-color 0.2s;
+}
+
+.changes-table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.changes-table td {
+  padding: 16px;
+  font-size: 14px;
+}
+
+.title-cell {
+  max-width: 300px;
+}
+
+.title-info strong {
+  display: block;
+  color: #2c3e50;
+  margin-bottom: 4px;
+}
+
+.title-info small {
+  color: #7f8c8d;
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.priority-badge,
+.status-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.priority-badge {
+  min-width: 70px;
+  text-align: center;
+}
+
+.priority-low {
+  background-color: #d5f4e6;
+  color: #27ae60;
+}
+
+.priority-medium {
+  background-color: #fdebd0;
+  color: #d68910;
+}
+
+.priority-high {
+  background-color: #fadbd8;
+  color: #c0392b;
+}
+
+.status-badge {
+  min-width: 90px;
+  text-align: center;
+}
+
+.status-pending {
+  background-color: #fef9e7;
+  color: #f39c12;
+}
+
+.status-approved {
+  background-color: #d5f4e6;
+  color: #27ae60;
+}
+
+.status-rejected {
+  background-color: #fadbd8;
+  color: #c0392b;
+}
+
+.actions-cell {
+  text-align: center;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-approve,
+.btn-reject {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.btn-approve {
+  background-color: #27ae60;
+  color: white;
+}
+
+.btn-approve:hover {
+  background-color: #229954;
+  box-shadow: 0 4px 8px rgba(39, 174, 96, 0.2);
+}
+
+.btn-reject {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.btn-reject:hover {
+  background-color: #c0392b;
+  box-shadow: 0 4px 8px rgba(231, 76, 60, 0.2);
+}
+
+@media (max-width: 1024px) {
+  .changes-table th,
+  .changes-table td {
+    padding: 12px;
+    font-size: 13px;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .btn-approve,
+  .btn-reject {
+    width: 100%;
+    padding: 6px 8px;
+  }
+}
